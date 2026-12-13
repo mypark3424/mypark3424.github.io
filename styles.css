@@ -94,3 +94,9 @@ h1 em { color:var(--accent); font-style:normal; white-space:nowrap; }
   .site-nav { gap:0; border-bottom:1px solid var(--line); top:100%; }
 }
 @media(max-width:31rem) { .actions a { width:100%; } }
+
+.reading { border-top:1px solid var(--line); margin-top:1.2rem; padding-top:1rem; }
+.reading strong { display:block; color:var(--muted); font-size:.8rem; margin-bottom:.35rem; }
+.reading a { color:var(--accent-2); text-underline-offset:4px; }
+.reading p { margin:.3rem 0 .7rem; }
+.card .more-links { margin:.2rem 0 0; }
